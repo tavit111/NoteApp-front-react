@@ -1,7 +1,7 @@
 import jwtDecode from "jwt-decode";
 import http from "./httpService";
 
-const apiEndpoint = `${process.env.REACT_APP_API_URL}/auth`;
+const apiEndpoint = `${import.meta.env.VITE_API_URL}/auth`;
 const tokenKey = "note-app-token";
 
 http.setToken(getToken());

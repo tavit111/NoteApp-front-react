@@ -1,6 +1,6 @@
 import http from "./httpService";
 
-const apiEndpoint = `${process.env.REACT_APP_API_URL}/categories`;
+const apiEndpoint = `${import.meta.env.VITE_API_URL}/categories`;
 
 function getCategories() {
   return http.get(apiEndpoint);

@@ -1,6 +1,6 @@
 import http from "./httpService";
 
-const apiEndpoint = `${process.env.REACT_APP_API_URL}/notes`;
+const apiEndpoint = `${import.meta.env.VITE_API_URL}/notes`;
 
 function getNotes() {
   return http.get(apiEndpoint);
