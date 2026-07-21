@@ -36,7 +36,7 @@ function updateNote(
   return http.put(`${apiEndpoint}/${id}`, {
     title,
     body,
-    category: category ?? null,
+    category: category?.trim() || null,
   });
 }
 
